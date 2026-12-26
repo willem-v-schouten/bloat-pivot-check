@@ -1,0 +1,1 @@
+Inspects table bloat metrics ingested from JSON Lines snapshots, pivots dead tuple ratios by schema, and emits line-buffered TSV rows.
